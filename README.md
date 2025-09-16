@@ -60,6 +60,16 @@ The project is structured as a Django application with a Telegram bot, divided i
 
 ## Changelog
 
+### [v1.2.0] 2025-09-11
+#### Authorization via JWT token and Telegram user ID:
+- **Before**: Authorization only via JWT.
+- **Now**: Changed authorization logic using JWT and user_id.
+
+### [v1.1.1] - 2025-09-01.09
+#### Activity date generation:
+- **Before**: Activity could be added the previous day.
+- **Now**: Modified date generation logic to account for the user's time zone.
+
 ### [v1.1.0] - 2025-08-23
 #### Custom Ascese Types
 - **Before**: Asceses could only be added to system-defined types.
